@@ -1,0 +1,37 @@
+{
+  "as_of": "2027-01-12T12:00Z",
+  "calendar": {
+    "weekly": {
+      "mon": [["09:00","12:00"],["13:00","17:00"]],
+      "tue": [["09:00","12:00"],["13:00","17:00"]],
+      "wed": [["09:00","17:00"]],
+      "thu": [["09:00","17:00"]],
+      "fri": [["09:00","17:00"]]
+    },
+    "holidays": ["2027-01-11"]
+  },
+  "tickets": [
+    {
+      "id": "demo-breach",
+      "opened": "2027-01-08T16:00Z",
+      "target_minutes": 180,
+      "events": [
+        {"at":"2027-01-12T10:00Z","kind":"pause"},
+        {"at":"2027-01-12T10:30Z","kind":"resume"}
+      ]
+    },
+    {
+      "id": "demo-resolved",
+      "opened": "2027-01-12T08:00Z",
+      "target_minutes": 60,
+      "events": [{"at":"2027-01-12T10:00Z","kind":"resolve"}]
+    },
+    {
+      "id": "demo-paused",
+      "opened": "2027-01-12T10:00Z",
+      "target_minutes": 90,
+      "events": [{"at":"2027-01-12T10:30Z","kind":"pause"}]
+    },
+    {"id":"demo-limit","opened":"2027-01-12T10:00Z","target_minutes":120}
+  ]
+}
